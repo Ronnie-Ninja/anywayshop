@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+    <main>
+        <header>
+            <nav>
+                <h1 class="logo">RONNIE</h1>
+                <div class="navs">
+                    <h1><a class="<?php echo (basename($_SERVER['PHP_SELF']) == 'home.html')? 'active' : ''; ?>"
+                            href="home.html" id="home" name="home">Home</a></h1>
+                    <h1><a class="<?php echo (basename($_SERVER['PHP_SELF']) == 'products.html')? 'active' : ''; ?>"
+                            href="products.html" id="products" name="products">Products</a></h1>
+                    <h1><a class="<?php echo (basename($_SERVER['PHP_SELF']) == 'service.html')? 'active' : ''; ?>"
+                            href="service.html" id="service" name="service">Services</a></h1>
+                    <h1><a class="<?php echo (basename($_SERVER['PHP_SELF']) == 'contact.html')? 'active' : ''; ?>"
+                            href="contact.html" id="contact" name="contact">Contacts</a></h1>
+                    <h1><a class="<?php echo (basename($_SERVER['PHP_SELF']) == 'abouts.html')? 'active' : ''; ?>"
+                            href="abouts.html" id="abouts" name="abouts">About's</a></h1>
+                </div>
+                <div class="profile">
+                    <a href="">
+                        <img src="pic2.jpeg" alt="">
+                    </a>
+                </div>
+            </nav>
+        </header>
+    </main>
+</body>
+<script src="script.js"></script>
+
+</html>
